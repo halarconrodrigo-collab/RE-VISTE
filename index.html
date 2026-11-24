@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RE-VISTE | Una prenda, muchas posibilidades</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <a href="#inicio" class="logo">
+        <span class="logo-icon">♻</span>
+        <span>RE-VISTE</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+    <nav class="nav" id="nav">
+        <a href="#cuenta">Mi cuenta</a>
+        <a href="#inicio">Inicio</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#personaliza">Personaliza</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#opiniones">Opiniones</a>
+    </nav>
+
+    <button class="cart-button" id="openCart">
+        🛒 <span>Carrito</span>
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+</header>
+
+<main>
+    <!-- PORTADA -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="eyebrow">MODA CREATIVA Y SOSTENIBLE</span>
+            <h1>Una prenda,<br><span>muchas posibilidades.</span></h1>
+            <p>
+                Transformamos prendas que ya no utilizas en nuevas creaciones.
+                Dale una segunda oportunidad a tu ropa y descubre una forma
+                diferente de vestir.
+            </p>
+            <div class="hero-buttons">
+                <a href="#catalogo" class="btn btn-primary">Explorar catálogo</a>
+                <a href="nosotros.html" class="btn btn-outline">Conócenos</a>
+            </div>
+            <div class="hero-note">♻ Reutiliza · Transforma · Vuelve a vestir</div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85"
+                 alt="Moda sostenible y creativa">
+            <div class="hero-label">
+                <strong>Moda con propósito</strong>
+                <span>Diseños únicos y reutilizados</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="benefits">
+        <article>
+            <span class="benefit-icon">🌱</span>
+            <h3>Menos residuos</h3>
+            <p>Ayudamos a reducir los desechos textiles.</p>
+        </article>
+        <article>
+            <span class="benefit-icon">🧵</span>
+            <h3>Diseños únicos</h3>
+            <p>Cada transformación tiene su propio estilo.</p>
+        </article>
+        <article>
+            <span class="benefit-icon">💚</span>
+            <h3>Segunda oportunidad</h3>
+            <p>Convertimos prendas usadas en nuevas creaciones.</p>
+        </article>
+        <article>
+            <span class="benefit-icon">💰</span>
+            <h3>Precios accesibles</h3>
+            <p>Moda creativa sin gastar de más.</p>
+        </article>
+    </section>
+
+    <!-- CATEGORÍAS -->
+    <section class="section categories-section" id="categorias">
+        <div class="section-heading">
+            <span class="eyebrow">ENCUENTRA TU ESTILO</span>
+            <h2>Compra por categoría</h2>
+            <p>Tenemos creaciones para todos.</p>
+        </div>
+
+        <div class="category-grid">
+            <button class="category-card" data-category="niños">
+                <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=700&q=80" alt="Ropa para niños">
+                <span class="category-overlay">
+                    <strong>Niños</strong><small>Descubrir colección →</small>
+                </span>
+            </button>
+            <button class="category-card" data-category="niñas">
+                <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=80" alt="Ropa para niñas">
+                <span class="category-overlay">
+                    <strong>Niñas</strong><small>Descubrir colección →</small>
+                </span>
+            </button>
+            <button class="category-card" data-category="hombres">
+                <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=700&q=80" alt="Ropa para hombres">
+                <span class="category-overlay">
+                    <strong>Hombres</strong><small>Descubrir colección →</small>
+                </span>
+            </button>
+            <button class="category-card" data-category="mujeres">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Ropa para mujeres">
+                <span class="category-overlay">
+                    <strong>Mujeres</strong><small>Descubrir colección →</small>
+                </span>
+            </button>
+        </div>
+    </section>
+
+    <!-- OFERTAS -->
+    <section class="offer-banner" id="ofertas">
+        <div>
+            <span class="eyebrow">PROMOCIONES RE-VISTE</span>
+            <h2>¡Renueva tu estilo<br>sin gastar de más!</h2>
+            <p>Descubre productos seleccionados con precios especiales.</p>
+            <button class="btn btn-light" id="showOffers">Ver ofertas</button>
+        </div>
+        <div class="offer-decoration">♻</div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="section catalog-section" id="catalogo">
+        <div class="section-heading">
+            <span class="eyebrow">CREACIONES CON UNA SEGUNDA VIDA</span>
+            <h2>Nuestro catálogo</h2>
+            <p>Encuentra tu próxima prenda favorita.</p>
+        </div>
+
+        <div class="catalog-tools">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="search" id="searchInput" placeholder="Buscar productos...">
+            </div>
+
+            <select id="categoryFilter" aria-label="Filtrar por público">
+                <option value="todos">Todos los públicos</option>
+                <option value="niños">Niños</option>
+                <option value="niñas">Niñas</option>
+                <option value="hombres">Hombres</option>
+                <option value="mujeres">Mujeres</option>
+            </select>
+
+            <select id="typeFilter" aria-label="Filtrar por tipo">
+                <option value="todos">Todos los tipos</option>
+                <option value="pantalones">Pantalones y shorts</option>
+                <option value="blusas">Blusas y polos</option>
+                <option value="vestidos">Vestidos y faldas</option>
+                <option value="bolsos">Bolsos y mochilas</option>
+                <option value="accesorios">Accesorios</option>
+                <option value="chalecos">Chalecos y casacas</option>
+            </select>
+
+            <select id="sizeFilter" aria-label="Filtrar por talla">
+                <option value="todos">Todas las tallas</option>
+                <option value="4">Niños: 4 años</option>
+                <option value="6">Niños: 6 años</option>
+                <option value="8">Niños: 8 años</option>
+                <option value="10">Niños: 10 años</option>
+                <option value="12">Niños: 12 años</option>
+                <option value="14">Niños: 14 años</option>
+                <option value="XS">XS</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="2XL">2XL</option>
+                <option value="3XL">3XL</option>
+                <option value="Única">Talla única</option>
+            </select>
+
+            <select id="sortFilter" aria-label="Ordenar productos">
+                <option value="default">Ordenar por</option>
+                <option value="low">Menor precio</option>
+                <option value="high">Mayor precio</option>
+                <option value="name">Nombre A-Z</option>
+            </select>
+
+            <label class="offers-only">
+                <input type="checkbox" id="offersOnly">
+                Solo ofertas
+            </label>
+        </div>
+
+        <div class="catalog-status">
+            <p id="resultCount">Mostrando productos</p>
+            <button class="clear-filters" id="clearFilters">Limpiar filtros</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty-message" id="emptyMessage" hidden>No encontramos productos con esos filtros. ¡Prueba otra búsqueda!</p>
+    </section>
+
+    <!-- NOVEDADES -->
+    <section class="new-section">
+        <div>
+            <span class="eyebrow">RECIÉN CREADOS</span>
+            <h2>¡Nuevas ideas, nuevos estilos!</h2>
+            <p>Explora las últimas transformaciones hechas con creatividad y materiales reutilizados.</p>
+            <a href="#catalogo" class="btn btn-primary">Descubrir novedades</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=900&q=85" alt="Colección de moda">
+    </section>
+
+    <!-- ANTES Y DESPUÉS -->
+    <section class="section transformation-section" id="transformaciones">
+        <div class="section-heading">
+            <span class="eyebrow">EL CAMBIO ESTÁ EN TUS MANOS</span>
+            <h2>Antes y después</h2>
+            <p>Observa cómo una prenda puede convertirse en algo completamente diferente.</p>
+        </div>
+
+        <div class="transformation-grid">
+            <article class="transformation-card">
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80" alt="Pantalón de mezclilla">
+                <div class="transformation-info">
+                    <span>ANTES</span>
+                    <h3>Pantalón de jean</h3>
+                </div>
+                <div class="transform-arrow">↓</div>
+                <div class="transformation-info after">
+                    <span>DESPUÉS</span>
+                    <h3>Short moderno</h3>
+                </div>
+            </article>
+
+            <article class="transformation-card">
+                <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80" alt="Bolso de tela">
+                <div class="transformation-info">
+                    <span>ANTES</span>
+                    <h3>Prenda de tela</h3>
+                </div>
+                <div class="transform-arrow">↓</div>
+                <div class="transformation-info after">
+                    <span>DESPUÉS</span>
+                    <h3>Bolso reutilizable</h3>
+                </div>
+            </article>
+        </div>
+        <p class="small-note">Imágenes referenciales de inspiración. Puedes reemplazarlas por fotografías de tus propias transformaciones.</p>
+    </section>
+
+    <!-- PERSONALIZACIÓN -->
+    <section class="custom-section" id="personaliza">
+        <div class="custom-image">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=85" alt="Confección y personalización de ropa">
+        </div>
+        <div class="custom-content">
+            <span class="eyebrow">TU IDEA, NUESTRA CREATIVIDAD</span>
+            <h2>¿Tienes una prenda que quieres transformar?</h2>
+            <p>Cuéntanos qué tienes en mente. Podemos convertir una prenda que ya no utilizas en una creación diferente y especial.</p>
+
+            <form id="customForm" class="custom-form">
+                <input type="text" id="customName" placeholder="Tu nombre" required>
+                <input type="text" id="customGarment" placeholder="¿Qué prenda deseas transformar?" required>
+                <textarea id="customIdea" placeholder="Describe tu idea o transformación..." rows="4" required></textarea>
+                <button class="btn btn-primary" type="submit">Enviar mi idea por WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- IMPACTO -->
+    <section class="impact-section">
+        <div class="section-heading">
+            <span class="eyebrow">PEQUEÑAS ACCIONES, GRANDES CAMBIOS</span>
+            <h2>Nuestro compromiso con el planeta</h2>
+            <p>Reutilizar también es una forma de cuidar nuestro entorno.</p>
+        </div>
+        <div class="impact-grid">
+            <article><span>♻</span><strong>Segunda vida</strong><p>Extendemos el uso de prendas que aún pueden aprovecharse.</p></article>
+            <article><span>🌎</span><strong>Menos desperdicio</strong><p>Promovemos el aprovechamiento creativo de los textiles.</p></article>
+            <article><span>🧵</span><strong>Creatividad</strong><p>Convertimos materiales existentes en nuevos diseños.</p></article>
+        </div>
+    </section>
+
+    <!-- OPINIONES -->
+    <section class="section reviews-section" id="opiniones">
+        <div class="section-heading">
+            <span class="eyebrow">LO QUE OPINAN</span>
+            <h2>Experiencias RE-VISTE</h2>
+            <p>La moda sostenible también se construye compartiendo experiencias.</p>
+        </div>
+        <div class="review-grid">
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>“Me encantó que mi pantalón pudiera convertirse en un short. ¡Es una idea muy original!”</p>
+                <strong>Cliente de RE-VISTE</strong>
+            </article>
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>“Los diseños son diferentes y me gusta que se aprovechen prendas que todavía sirven.”</p>
+                <strong>Cliente de RE-VISTE</strong>
+            </article>
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>“Encontré un bolso bonito y práctico. Es genial apoyar la reutilización.”</p>
+                <strong>Cliente de RE-VISTE</strong>
+            </article>
+        </div>
+        <p class="small-note">Opiniones de ejemplo para la presentación del proyecto. Reemplázalas por comentarios reales cuando los tengas.</p>
+    </section>
+
+
+</main>
+
+
+<section class="reviews-section" id="opiniones">
+    <div class="reviews-container">
+        <h2>Opiniones de nuestros clientes</h2>
+        <p>Tu opinión nos ayuda a seguir creando un mundo más sostenible.</p>
+
+        <div class="review-summary">
+            <h3 id="averageRating">0.0 ⭐</h3>
+            <p id="totalReviews">Todavía no hay opiniones.</p>
+        </div>
+
+        <form id="reviewForm" class="review-form">
+            <h3>¡Déjanos tu opinión!</h3>
+
+            <label for="reviewName">Tu nombre:</label>
+            <input type="text" id="reviewName"
+                   placeholder="Escribe tu nombre" required>
+
+            <label>Tu calificación:</label>
+            <div class="star-rating" id="starRating">
+                <button type="button" data-rating="1">★</button>
+                <button type="button" data-rating="2">★</button>
+                <button type="button" data-rating="3">★</button>
+                <button type="button" data-rating="4">★</button>
+                <button type="button" data-rating="5">★</button>
+            </div>
+
+            <input type="hidden" id="reviewStars" value="0">
+
+            <label for="reviewComment">Tu comentario:</label>
+            <textarea id="reviewComment"
+                      placeholder="Cuéntanos qué te pareció RE-VISTE..."
+                      required></textarea>
+
+            <button type="submit" class="review-submit">
+                Publicar opinión
+            </button>
+        </form>
+
+        <div id="reviewsList" class="reviews-list"></div>
+    </div>
+</section>
+
+
+<!-- CUENTA DE CLIENTE -->
+<section class="account-section" id="cuenta">
+    <div class="account-box">
+        <h2>Mi cuenta RE-VISTE</h2>
+        <p>Regístrate o inicia sesión para formar parte de nuestra comunidad.</p>
+
+        <div id="userInfo" hidden>
+            <h3 id="welcomeUser"></h3>
+            <p id="userEmail"></p>
+            <button type="button" id="logoutButton">
+                Cerrar sesión
+            </button>
+        </div>
+
+        <form id="registerForm">
+            <h3>Crear una cuenta</h3>
+
+            <input id="registerName" type="text"
+                   placeholder="Tu nombre" required>
+
+            <input id="registerEmail" type="email"
+                   placeholder="Tu correo Gmail" required>
+
+            <input id="registerPassword" type="password"
+                   placeholder="Crea una contraseña (mínimo 6 caracteres)"
+                   minlength="6" required>
+
+            <button type="submit">Crear cuenta</button>
+        </form>
+
+        <hr>
+
+        <form id="loginForm">
+            <h3>Ya tengo una cuenta</h3>
+
+            <input id="loginEmail" type="email"
+                   placeholder="Tu correo electrónico" required>
+
+            <input id="loginPassword" type="password"
+                   placeholder="Tu contraseña de RE-VISTE" required>
+
+            <button type="submit">Iniciar sesión</button>
+        </form>
+
+        <button type="button" id="googleLogin">
+            Continuar con Google
+        </button>
+
+        <p id="authMessage" role="status"></p>
+    </div>
+</section>
+
+
+<!-- CONTACTO -->
+<footer id="contacto" class="footer">
+    <div class="footer-main">
+        <div>
+            <a href="#inicio" class="logo footer-logo"><span class="logo-icon">♻</span> RE-VISTE</a>
+            <p>Una prenda, muchas posibilidades.</p>
+            <p>Transformamos ropa, creamos nuevas oportunidades.</p>
+            <p class="team-credit">Proyecto elaborado por: Harvey Nick Alarcón Rodrigo y Ariana Briyith Edquen Portales.</p>
+        </div>
+        <div>
+            <h3>Explora</h3>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#ofertas">Ofertas</a>
+            <a href="#personaliza">Personaliza</a>
+        </div>
+        <div>
+            <h3>Información</h3>
+            <a href="nosotros.html">Conoce al equipo</a>
+            <a href="#transformaciones">Transformaciones</a>
+            <a href="#opiniones">Opiniones</a>
+        </div>
+        <div>
+            <h3>Contáctanos</h3>
+            <p>Escríbenos para realizar tu pedido o resolver tus dudas.</p>
+            <a class="footer-whatsapp" href="https://wa.me/51999999999" target="_blank" rel="noopener">WhatsApp ↗</a>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2026 RE-VISTE. Proyecto de moda y reutilización textil.</div>
+</footer>
+
+<!-- PANEL DEL CARRITO -->
+<div class="cart-backdrop" id="cartBackdrop"></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Carrito de compras">
+    <div class="cart-header">
+        <h2>Tu carrito 🛒</h2>
+        <button id="closeCart" class="close-button" aria-label="Cerrar carrito">×</button>
+    </div>
+    <div id="cartItems" class="cart-items">
+        <p class="cart-empty">Tu carrito está vacío.</p>
+    </div>
+    <div class="cart-footer">
+        <div class="cart-total"><span>Total:</span><strong id="cartTotal">S/ 0.00</strong></div>
+        <button id="checkoutButton" class="btn btn-primary full-button">Finalizar pedido por WhatsApp</button>
+        <p class="small-note">El pedido se enviará para coordinar la compra. El pago se acuerda directamente.</p>
+    </div>
+</aside>
+
+<!-- VENTANA DE DETALLES -->
+<div class="modal-backdrop" id="detailModal">
+    <div class="detail-modal">
+        <button class="close-button modal-close" id="closeDetail" aria-label="Cerrar">×</button>
+        <div id="detailContent"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script src="script.js"></script>
+<script src="script.js"></script>
+<script type="module" src="auth.js"></script>
+</body>
+</body>
+</html>
