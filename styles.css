@@ -1613,3 +1613,19 @@ img {
     color: #52745c;
     font-size: 14px;
 }
+
+
+/* AJUSTE DE FOTOGRAFIAS DE LOS CREADORES */
+
+.integrantes .persona img {
+    display: block !important;
+    width: 150px !important;
+    height: 150px !important;
+    max-width: 150px !important;
+    object-fit: cover !important;
+    object-position: center;
+    border-radius: 50% !important;
+    border: 5px solid white;
+    outline: 4px solid #66bb6a;
+    margin: 0 auto 20px auto;
+}
