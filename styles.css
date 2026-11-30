@@ -1568,3 +1568,48 @@ img {
     margin-top: 15px;
     font-weight: bold;
 }
+
+
+/* DISEÑO DE LOS CREADORES RE-VISTE */
+
+.integrantes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin: 35px auto;
+}
+
+.integrantes .persona {
+    width: 250px;
+    padding: 25px 15px;
+    text-align: center;
+    background: #e8f5e9;
+    border: 2px solid #a5d6a7;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.integrantes .persona img {
+    width: 155px;
+    height: 155px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+    outline: 4px solid #66bb6a;
+    background: #c8e6c9;
+    margin-bottom: 18px;
+}
+
+.integrantes .persona h3 {
+    color: #246b45;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.integrantes .persona p {
+    color: #52745c;
+    font-size: 14px;
+}
