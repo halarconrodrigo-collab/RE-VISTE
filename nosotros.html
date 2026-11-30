@@ -213,18 +213,37 @@
                 margin: 6px;
             }
         }
-        .integrantes .persona img {
-    display: block !important;
-    width: 140px !important;
-    height: 140px !important;
-    max-width: 140px !important;
-    object-fit: cover !important;
-    object-position: center;
-    border-radius: 50% !important;
-    border: 5px solid white !important;
-    outline: 4px solid #66bb6a !important;
-    margin: 15px auto 20px auto !important;
+        
+.integrantes {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
 }
+
+.integrantes .persona {
+    width: 250px !important;
+    padding: 25px !important;
+    text-align: center;
+    background: #e8f5e9 !important;
+    border: 2px solid #a5d6a7;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.integrantes .persona img {
+    display: block !important;
+    width: 130px !important;
+    height: 130px !important;
+    max-width: 130px !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+    border: 5px solid white;
+    outline: 4px solid #66bb6a;
+    margin: 10px auto 20px !important;
+}
+
     </style>
 </head>
 
